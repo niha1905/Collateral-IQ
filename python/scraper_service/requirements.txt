@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+requests
+beautifulsoup4
+pydantic
+joblib
+numpy
+pandas
+scikit-learn
+xgboost
+google-generativeai

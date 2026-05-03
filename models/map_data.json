@@ -1,0 +1,1782 @@
+[
+  {
+    "locality": "Alwarpet",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 1000,
+    "median_price": 1000,
+    "rpi": 56.6,
+    "liquidity": "fast",
+    "listings": 11
+  },
+  {
+    "locality": "Shenoy Nagar",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 1000,
+    "median_price": 1000,
+    "rpi": 68.8,
+    "liquidity": "fast",
+    "listings": 2
+  },
+  {
+    "locality": "Royapettah",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 1000,
+    "median_price": 1000,
+    "rpi": 61.0,
+    "liquidity": "fast",
+    "listings": 24
+  },
+  {
+    "locality": "Kottivakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 1000,
+    "median_price": 1000,
+    "rpi": 64.8,
+    "liquidity": "medium",
+    "listings": 3
+  },
+  {
+    "locality": "Sembakkam",
+    "lat": 12.9503,
+    "lng": 80.1297,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 37.5,
+    "liquidity": "fast",
+    "listings": 61
+  },
+  {
+    "locality": "Selaiyur",
+    "lat": 12.9054,
+    "lng": 80.1431,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 39.9,
+    "liquidity": "fast",
+    "listings": 82
+  },
+  {
+    "locality": "Mogappair",
+    "lat": 13.0869,
+    "lng": 80.185,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 37.1,
+    "liquidity": "medium",
+    "listings": 30
+  },
+  {
+    "locality": "Ambattur",
+    "lat": 13.1143,
+    "lng": 80.1548,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 33.8,
+    "liquidity": "medium",
+    "listings": 34
+  },
+  {
+    "locality": "Pallavaram",
+    "lat": 12.9675,
+    "lng": 80.1491,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 33.9,
+    "liquidity": "medium",
+    "listings": 37
+  },
+  {
+    "locality": "Virugambakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 42.5,
+    "liquidity": "fast",
+    "listings": 8
+  },
+  {
+    "locality": "Thirumazhisai",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 31.6,
+    "liquidity": "medium",
+    "listings": 15
+  },
+  {
+    "locality": "Moolakadai",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 35.5,
+    "liquidity": "fast",
+    "listings": 4
+  },
+  {
+    "locality": "Ottiyambakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 44.1,
+    "liquidity": "fast",
+    "listings": 8
+  },
+  {
+    "locality": "Perungalathur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 36.1,
+    "liquidity": "fast",
+    "listings": 59
+  },
+  {
+    "locality": "Gerugambakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 34.1,
+    "liquidity": "medium",
+    "listings": 15
+  },
+  {
+    "locality": "Anna Nagar",
+    "lat": 13.085,
+    "lng": 80.2101,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 43.2,
+    "liquidity": "medium",
+    "listings": 25
+  },
+  {
+    "locality": "Gopalapuram",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 46.4,
+    "liquidity": "medium",
+    "listings": 2
+  },
+  {
+    "locality": "Pammal",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 34.8,
+    "liquidity": "medium",
+    "listings": 139
+  },
+  {
+    "locality": "Porur",
+    "lat": 13.0358,
+    "lng": 80.1561,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 35.5,
+    "liquidity": "medium",
+    "listings": 37
+  },
+  {
+    "locality": "Navallur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 39.8,
+    "liquidity": "medium",
+    "listings": 15
+  },
+  {
+    "locality": "Sholinganallur",
+    "lat": 12.901,
+    "lng": 80.2279,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 38.4,
+    "liquidity": "medium",
+    "listings": 99
+  },
+  {
+    "locality": "Vanagaram",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 33.0,
+    "liquidity": "medium",
+    "listings": 33
+  },
+  {
+    "locality": "T Nagar",
+    "lat": 13.0418,
+    "lng": 80.2341,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 50.2,
+    "liquidity": "fast",
+    "listings": 20
+  },
+  {
+    "locality": "Guindy",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 39.0,
+    "liquidity": "medium",
+    "listings": 12
+  },
+  {
+    "locality": "Madipakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 37.4,
+    "liquidity": "medium",
+    "listings": 40
+  },
+  {
+    "locality": "Perumbakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 36.6,
+    "liquidity": "medium",
+    "listings": 62
+  },
+  {
+    "locality": "Velachery",
+    "lat": 12.975,
+    "lng": 80.2212,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 37.7,
+    "liquidity": "fast",
+    "listings": 12
+  },
+  {
+    "locality": "Medavakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 36.5,
+    "liquidity": "fast",
+    "listings": 111
+  },
+  {
+    "locality": "Gowrivakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 35.8,
+    "liquidity": "fast",
+    "listings": 12
+  },
+  {
+    "locality": "Chromepet",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 36.3,
+    "liquidity": "fast",
+    "listings": 79
+  },
+  {
+    "locality": "Thalambur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 35.0,
+    "liquidity": "fast",
+    "listings": 4
+  },
+  {
+    "locality": "Thandalam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 31.0,
+    "liquidity": "medium",
+    "listings": 10
+  },
+  {
+    "locality": "Ayanambakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 34.1,
+    "liquidity": "medium",
+    "listings": 18
+  },
+  {
+    "locality": "Kanathur Reddikuppam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 56.9,
+    "liquidity": "fast",
+    "listings": 9
+  },
+  {
+    "locality": "Adyar",
+    "lat": 13.0067,
+    "lng": 80.2582,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 48.2,
+    "liquidity": "fast",
+    "listings": 11
+  },
+  {
+    "locality": "Kolapakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 38.8,
+    "liquidity": "fast",
+    "listings": 44
+  },
+  {
+    "locality": "Thaiyur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 35.3,
+    "liquidity": "medium",
+    "listings": 21
+  },
+  {
+    "locality": "Thoraipakkam OMR",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 38.1,
+    "liquidity": "fast",
+    "listings": 6
+  },
+  {
+    "locality": "Poonamallee",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 36.6,
+    "liquidity": "fast",
+    "listings": 25
+  },
+  {
+    "locality": "Padur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 36.8,
+    "liquidity": "fast",
+    "listings": 26
+  },
+  {
+    "locality": "East Tambaram",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 34.7,
+    "liquidity": "medium",
+    "listings": 49
+  },
+  {
+    "locality": "Tiruvottiyur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 38.1,
+    "liquidity": "fast",
+    "listings": 30
+  },
+  {
+    "locality": "Iyappanthangal",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 40.6,
+    "liquidity": "medium",
+    "listings": 15
+  },
+  {
+    "locality": "Padappai",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 35.6,
+    "liquidity": "fast",
+    "listings": 5
+  },
+  {
+    "locality": "Mugalivakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 34.5,
+    "liquidity": "medium",
+    "listings": 13
+  },
+  {
+    "locality": "Kelambakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 36.1,
+    "liquidity": "fast",
+    "listings": 70
+  },
+  {
+    "locality": "Thirumullaivoyal",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 32.0,
+    "liquidity": "medium",
+    "listings": 44
+  },
+  {
+    "locality": "Madhavaram",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 34.9,
+    "liquidity": "medium",
+    "listings": 81
+  },
+  {
+    "locality": "Kundrathur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 37.6,
+    "liquidity": "fast",
+    "listings": 18
+  },
+  {
+    "locality": "Vengaivasal",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 37.2,
+    "liquidity": "fast",
+    "listings": 11
+  },
+  {
+    "locality": "Siruseri",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 34.7,
+    "liquidity": "medium",
+    "listings": 18
+  },
+  {
+    "locality": "Manapakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 37.4,
+    "liquidity": "medium",
+    "listings": 8
+  },
+  {
+    "locality": "Karapakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 39.9,
+    "liquidity": "fast",
+    "listings": 27
+  },
+  {
+    "locality": "Sithalapakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 34.1,
+    "liquidity": "medium",
+    "listings": 20
+  },
+  {
+    "locality": "Madambakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 38.8,
+    "liquidity": "fast",
+    "listings": 23
+  },
+  {
+    "locality": "Perungudi",
+    "lat": 12.9611,
+    "lng": 80.2426,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 40.6,
+    "liquidity": "medium",
+    "listings": 88
+  },
+  {
+    "locality": "Vadapalani",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 39.0,
+    "liquidity": "medium",
+    "listings": 24
+  },
+  {
+    "locality": "Thiruvidandhai",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 48.8,
+    "liquidity": "medium",
+    "listings": 1
+  },
+  {
+    "locality": "Kotturpuram",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 45.3,
+    "liquidity": "medium",
+    "listings": 20
+  },
+  {
+    "locality": "Velappanchavadi",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 38.6,
+    "liquidity": "fast",
+    "listings": 4
+  },
+  {
+    "locality": "Kilpauk",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 51.3,
+    "liquidity": "fast",
+    "listings": 9
+  },
+  {
+    "locality": "Besant Nagar",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 45.1,
+    "liquidity": "medium",
+    "listings": 4
+  },
+  {
+    "locality": "Vellakkal",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 34.4,
+    "liquidity": "medium",
+    "listings": 1
+  },
+  {
+    "locality": "Avadi",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 37.7,
+    "liquidity": "fast",
+    "listings": 3
+  },
+  {
+    "locality": "Kolathur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 39.0,
+    "liquidity": "fast",
+    "listings": 37
+  },
+  {
+    "locality": "Thiruvanmiyur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 38.4,
+    "liquidity": "fast",
+    "listings": 6
+  },
+  {
+    "locality": "Periyar Nagar",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 47.8,
+    "liquidity": "fast",
+    "listings": 2
+  },
+  {
+    "locality": "Nanmangalam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 35.9,
+    "liquidity": "fast",
+    "listings": 21
+  },
+  {
+    "locality": "Anakaputhur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 31.7,
+    "liquidity": "medium",
+    "listings": 6
+  },
+  {
+    "locality": "Urapakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 36.2,
+    "liquidity": "fast",
+    "listings": 10
+  },
+  {
+    "locality": "Kovur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 37.0,
+    "liquidity": "fast",
+    "listings": 21
+  },
+  {
+    "locality": "Nungambakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 49.2,
+    "liquidity": "fast",
+    "listings": 3
+  },
+  {
+    "locality": "Maduravoyal",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 33.0,
+    "liquidity": "fast",
+    "listings": 1
+  },
+  {
+    "locality": "Guduvancheri",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 35.2,
+    "liquidity": "fast",
+    "listings": 12
+  },
+  {
+    "locality": "Koyambedu",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 35.4,
+    "liquidity": "medium",
+    "listings": 19
+  },
+  {
+    "locality": "Korattur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 36.7,
+    "liquidity": "fast",
+    "listings": 4
+  },
+  {
+    "locality": "Iyyappanthangal",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 36.1,
+    "liquidity": "medium",
+    "listings": 36
+  },
+  {
+    "locality": "Madhavaram Milk Colony",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 51.7,
+    "liquidity": "fast",
+    "listings": 1
+  },
+  {
+    "locality": "Jeth Nagar",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 42.8,
+    "liquidity": "fast",
+    "listings": 1
+  },
+  {
+    "locality": "Mangadu",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 33.0,
+    "liquidity": "medium",
+    "listings": 4
+  },
+  {
+    "locality": "Singaperumal Koil",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 32.5,
+    "liquidity": "medium",
+    "listings": 4
+  },
+  {
+    "locality": "Madhanandapuram",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 37.7,
+    "liquidity": "fast",
+    "listings": 1
+  },
+  {
+    "locality": "Kandigai",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 34.1,
+    "liquidity": "medium",
+    "listings": 4
+  },
+  {
+    "locality": "Veppampattu",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 33.3,
+    "liquidity": "fast",
+    "listings": 149
+  },
+  {
+    "locality": "Saidapet",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 37.2,
+    "liquidity": "medium",
+    "listings": 9
+  },
+  {
+    "locality": "Oragadam Village Ambattur Talu",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 36.5,
+    "liquidity": "fast",
+    "listings": 1
+  },
+  {
+    "locality": "Pattabiram",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 32.5,
+    "liquidity": "medium",
+    "listings": 6
+  },
+  {
+    "locality": "Mahabalipuram",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 33.9,
+    "liquidity": "fast",
+    "listings": 1
+  },
+  {
+    "locality": "Ayapakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 36.0,
+    "liquidity": "medium",
+    "listings": 9
+  },
+  {
+    "locality": "Chitlapakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 39.3,
+    "liquidity": "fast",
+    "listings": 8
+  },
+  {
+    "locality": "Puzhal",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 51.6,
+    "liquidity": "fast",
+    "listings": 2
+  },
+  {
+    "locality": "Washermanpet",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 40.5,
+    "liquidity": "fast",
+    "listings": 1
+  },
+  {
+    "locality": "Thiruverkadu",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 34.7,
+    "liquidity": "medium",
+    "listings": 4
+  },
+  {
+    "locality": "Pozhichalur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 32.2,
+    "liquidity": "medium",
+    "listings": 18
+  },
+  {
+    "locality": "Mannur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 32.6,
+    "liquidity": "fast",
+    "listings": 1
+  },
+  {
+    "locality": "West Mambalam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 55.3,
+    "liquidity": "fast",
+    "listings": 47
+  },
+  {
+    "locality": "Kattupakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 41.6,
+    "liquidity": "fast",
+    "listings": 6
+  },
+  {
+    "locality": "Maraimalai Nagar",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 39.2,
+    "liquidity": "fast",
+    "listings": 4
+  },
+  {
+    "locality": "Chetpet",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 46.1,
+    "liquidity": "fast",
+    "listings": 2
+  },
+  {
+    "locality": "Ramapuram",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 36.2,
+    "liquidity": "fast",
+    "listings": 6
+  },
+  {
+    "locality": "Alandur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 33.0,
+    "liquidity": "medium",
+    "listings": 5
+  },
+  {
+    "locality": "Red Hills",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 28.0,
+    "liquidity": "medium",
+    "listings": 1
+  },
+  {
+    "locality": "K K Nagar",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 42.0,
+    "liquidity": "fast",
+    "listings": 1
+  },
+  {
+    "locality": "Purasawalkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 39.7,
+    "liquidity": "medium",
+    "listings": 2
+  },
+  {
+    "locality": "Ramavaram",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 37.3,
+    "liquidity": "fast",
+    "listings": 2
+  },
+  {
+    "locality": "Saligramam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 44.9,
+    "liquidity": "fast",
+    "listings": 4
+  },
+  {
+    "locality": "Valasaravakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 45.5,
+    "liquidity": "fast",
+    "listings": 4
+  },
+  {
+    "locality": "Semmancheri",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 36.1,
+    "liquidity": "fast",
+    "listings": 11
+  },
+  {
+    "locality": "Ottiyabakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 33.3,
+    "liquidity": "fast",
+    "listings": 6
+  },
+  {
+    "locality": "Nanganallur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 40.7,
+    "liquidity": "fast",
+    "listings": 4
+  },
+  {
+    "locality": "Pallikaranai",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 34.3,
+    "liquidity": "fast",
+    "listings": 9
+  },
+  {
+    "locality": "Muttukadu",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 62.0,
+    "liquidity": "fast",
+    "listings": 1
+  },
+  {
+    "locality": "Tharapakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 32.7,
+    "liquidity": "medium",
+    "listings": 2
+  },
+  {
+    "locality": "Egmore",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 44.1,
+    "liquidity": "medium",
+    "listings": 7
+  },
+  {
+    "locality": "Anna Nagar East",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 51.5,
+    "liquidity": "fast",
+    "listings": 2
+  },
+  {
+    "locality": "Ayanavaram",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 41.3,
+    "liquidity": "fast",
+    "listings": 3
+  },
+  {
+    "locality": "Raja Annamalai Puram",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 1000,
+    "rpi": 51.5,
+    "liquidity": "fast",
+    "listings": 3
+  },
+  {
+    "locality": "Aminjikarai",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 47.7,
+    "liquidity": "fast",
+    "listings": 4
+  },
+  {
+    "locality": "Purasaiwakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 44.5,
+    "liquidity": "medium",
+    "listings": 2
+  },
+  {
+    "locality": "Periyapanicheri",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 37.8,
+    "liquidity": "medium",
+    "listings": 1
+  },
+  {
+    "locality": "Kattankulathur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 31.5,
+    "liquidity": "medium",
+    "listings": 9
+  },
+  {
+    "locality": "Kotivakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 43.7,
+    "liquidity": "medium",
+    "listings": 5
+  },
+  {
+    "locality": "Kumananchavadi",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 34.4,
+    "liquidity": "medium",
+    "listings": 1
+  },
+  {
+    "locality": "Perumalpattu",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 35.1,
+    "liquidity": "fast",
+    "listings": 4
+  },
+  {
+    "locality": "Kodambakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 32.1,
+    "liquidity": "medium",
+    "listings": 4
+  },
+  {
+    "locality": "Sevvapet",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 36.4,
+    "liquidity": "fast",
+    "listings": 1
+  },
+  {
+    "locality": "tambaram west",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 40.9,
+    "liquidity": "fast",
+    "listings": 14
+  },
+  {
+    "locality": "Kovilambakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 36.2,
+    "liquidity": "fast",
+    "listings": 6
+  },
+  {
+    "locality": "Rajakilpakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 39.3,
+    "liquidity": "fast",
+    "listings": 19
+  },
+  {
+    "locality": "Villivakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 39.1,
+    "liquidity": "fast",
+    "listings": 1
+  },
+  {
+    "locality": "Chengalpattu",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 27.6,
+    "liquidity": "medium",
+    "listings": 1
+  },
+  {
+    "locality": "Cholambedu",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 32.6,
+    "liquidity": "medium",
+    "listings": 1
+  },
+  {
+    "locality": "Nesapakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 34.1,
+    "liquidity": "medium",
+    "listings": 6
+  },
+  {
+    "locality": "Padapai",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 32.0,
+    "liquidity": "medium",
+    "listings": 1
+  },
+  {
+    "locality": "Neelankarai",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 51.4,
+    "liquidity": "fast",
+    "listings": 1
+  },
+  {
+    "locality": "Vadanemmeli",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 36.3,
+    "liquidity": "fast",
+    "listings": 28
+  },
+  {
+    "locality": "Kumaran Nagar",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 32.1,
+    "liquidity": "fast",
+    "listings": 1
+  },
+  {
+    "locality": "Ashok Nagar",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 41.3,
+    "liquidity": "fast",
+    "listings": 1
+  },
+  {
+    "locality": "Adambakam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 35.9,
+    "liquidity": "fast",
+    "listings": 8
+  },
+  {
+    "locality": "Perambur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 36.4,
+    "liquidity": "fast",
+    "listings": 2
+  },
+  {
+    "locality": "Keelkattalai",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 36.0,
+    "liquidity": "fast",
+    "listings": 9
+  },
+  {
+    "locality": "Kodungaiyur West",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 38.1,
+    "liquidity": "fast",
+    "listings": 2
+  },
+  {
+    "locality": "Pudupakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 40.0,
+    "liquidity": "fast",
+    "listings": 7
+  },
+  {
+    "locality": "Padi",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 37.0,
+    "liquidity": "fast",
+    "listings": 1
+  },
+  {
+    "locality": "Mogappair East",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 37.0,
+    "liquidity": "fast",
+    "listings": 1
+  },
+  {
+    "locality": "Elandanur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 33.6,
+    "liquidity": "fast",
+    "listings": 6
+  },
+  {
+    "locality": "Pazavanthangal",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 32.8,
+    "liquidity": "medium",
+    "listings": 1
+  },
+  {
+    "locality": "Thiruporur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 32.5,
+    "liquidity": "fast",
+    "listings": 3
+  },
+  {
+    "locality": "Moolacheri",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 34.9,
+    "liquidity": "medium",
+    "listings": 4
+  },
+  {
+    "locality": "Kolapakkam Vandalur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 33.6,
+    "liquidity": "medium",
+    "listings": 1
+  },
+  {
+    "locality": "Veppampatttu",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 35.6,
+    "liquidity": "fast",
+    "listings": 2
+  },
+  {
+    "locality": "Manali",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 37.7,
+    "liquidity": "fast",
+    "listings": 1
+  },
+  {
+    "locality": "Jamalia",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 47.4,
+    "liquidity": "medium",
+    "listings": 2
+  },
+  {
+    "locality": "Gokulapuram",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 36.2,
+    "liquidity": "fast",
+    "listings": 1
+  },
+  {
+    "locality": "Iyyapa Nagar",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 37.2,
+    "liquidity": "fast",
+    "listings": 1
+  },
+  {
+    "locality": "West Tambaram",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 32.8,
+    "liquidity": "medium",
+    "listings": 7
+  },
+  {
+    "locality": "Old Pallavaram",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 33.7,
+    "liquidity": "medium",
+    "listings": 1
+  },
+  {
+    "locality": "Sriperumbudur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 37.8,
+    "liquidity": "medium",
+    "listings": 1
+  },
+  {
+    "locality": "Ponniammanmedu",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 52.1,
+    "liquidity": "medium",
+    "listings": 1
+  },
+  {
+    "locality": "Kovalam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 63.1,
+    "liquidity": "fast",
+    "listings": 2
+  },
+  {
+    "locality": "CIT Nagar",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 44.2,
+    "liquidity": "medium",
+    "listings": 1
+  },
+  {
+    "locality": "Agaramthen",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 43.0,
+    "liquidity": "fast",
+    "listings": 7
+  },
+  {
+    "locality": "Vengambakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 43.8,
+    "liquidity": "fast",
+    "listings": 7
+  },
+  {
+    "locality": "Mambakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 34.5,
+    "liquidity": "fast",
+    "listings": 2
+  },
+  {
+    "locality": "Nallambakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 38.6,
+    "liquidity": "fast",
+    "listings": 2
+  },
+  {
+    "locality": "Peerakankaranai",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 37.0,
+    "liquidity": "fast",
+    "listings": 3
+  },
+  {
+    "locality": "Rathinamangalam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 36.4,
+    "liquidity": "medium",
+    "listings": 2
+  },
+  {
+    "locality": "Nandambakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 41.1,
+    "liquidity": "fast",
+    "listings": 3
+  },
+  {
+    "locality": "Jafferkhanpet",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 41.2,
+    "liquidity": "fast",
+    "listings": 2
+  },
+  {
+    "locality": "Arumbakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 38.3,
+    "liquidity": "fast",
+    "listings": 2
+  },
+  {
+    "locality": "Kuthambakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 34.3,
+    "liquidity": "fast",
+    "listings": 2
+  },
+  {
+    "locality": "Thirumalpur",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 28.1,
+    "liquidity": "medium",
+    "listings": 2
+  },
+  {
+    "locality": "Mahindra World City",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 37.0,
+    "liquidity": "fast",
+    "listings": 2
+  },
+  {
+    "locality": "Oragadam Industrial Corridor",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 39.7,
+    "liquidity": "medium",
+    "listings": 4
+  },
+  {
+    "locality": "Ragavendra Colony",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 31.8,
+    "liquidity": "medium",
+    "listings": 7
+  },
+  {
+    "locality": "Ambattur INDUSTRIAL ESTATE",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 31.9,
+    "liquidity": "medium",
+    "listings": 10
+  },
+  {
+    "locality": "Mannivakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 31.6,
+    "liquidity": "medium",
+    "listings": 1
+  },
+  {
+    "locality": "Kil Ayanambakkam",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avg_price": 0,
+    "median_price": 0,
+    "rpi": 33.6,
+    "liquidity": "medium",
+    "listings": 1
+  }
+]

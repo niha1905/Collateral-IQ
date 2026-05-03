@@ -1,0 +1,44 @@
+{
+  "valuation_features": [
+    "area_sqft",
+    "bedrooms",
+    "bathrooms",
+    "age_years",
+    "locality_enc",
+    "builder_enc",
+    "status_enc",
+    "price_per_sqft",
+    "room_density",
+    "bath_bed_ratio",
+    "freshness_score",
+    "is_new",
+    "is_ready",
+    "locality_mean",
+    "locality_median",
+    "locality_std",
+    "price_vs_locality_mean",
+    "builder_portfolio_size"
+  ],
+  "liquidity_features": [
+    "area_sqft",
+    "bedrooms",
+    "bathrooms",
+    "age_years",
+    "locality_enc",
+    "builder_enc",
+    "status_enc",
+    "room_density",
+    "bath_bed_ratio",
+    "freshness_score",
+    "is_new",
+    "is_ready",
+    "locality_mean",
+    "locality_median",
+    "locality_std",
+    "builder_portfolio_size"
+  ],
+  "liquidity_classes": [
+    "fast",
+    "medium"
+  ]
+}
